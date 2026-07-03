@@ -1,0 +1,1829 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0"
+    />
+    <meta name="theme-color" content="#0B0F19" />
+
+    <title>
+      Jay Ambe Tours & Travels | Luxury Bus, Mini Bus & Picnic Tours in
+      Ahmedabad
+    </title>
+    <meta
+      name="description"
+      content="Jay Ambe Tours & Travels — Ahmedabad's premium Luxury Bus, Mini Bus, School Picnic and LTS Tours organizer. Book AC coaches and personalized routes with Paresh & Varun Desai."
+    />
+    <meta
+      name="keywords"
+      content="Jay Ambe Tours and Travels, Luxury Bus Ahmedabad, Mini Bus Rental Ahmedabad, School Picnic Bus, Ghatlodia Travels, LTS Tours Organizer, Bus Rental Gujarat"
+    />
+    <meta name="author" content="Jay Ambe Tours & Travels" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Jay Ambe Tours & Travels — Your Journey, Elevated"
+    />
+    <meta
+      property="og:description"
+      content="Ahmedabad's premium Luxury Bus, Mini Bus, School Picnic and LTS Tours organizer. Book AC coaches with personalized routes."
+    />
+    <meta property="og:site_name" content="Jay Ambe Tours & Travels" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Jay Ambe Tours & Travels — Your Journey, Elevated"
+    />
+    <meta
+      name="twitter:description"
+      content="Luxury Bus, Mini Bus, School Picnic & LTS Tours across Gujarat. Ahmedabad based."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif&family=JetBrains+Mono:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Space Grotesk", "sans-serif"],
+              serif: ["Instrument Serif", "serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            colors: {
+              obsidian: "#0B0F19",
+              ink: "#0E1424",
+              cyber: "#22D3EE",
+              emerald2: "#10B981",
+              gold: "#F5B301",
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- JSON-LD: LocalBusiness -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TravelAgency",
+        "name": "Jay Ambe Tours & Travels",
+        "image": "",
+        "description": "Luxury Bus, Mini Bus, School Picnic & LTS Tours Organizer based in Ahmedabad, Gujarat.",
+        "url": "/",
+        "telephone": [
+          "+919408391900",
+          "+917698235959",
+          "+919374068731",
+          "+919426419293"
+        ],
+        "email": "Jayambe070@gmail.com",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "17, Kirti Tenament, b/h. Shankarda Hall, K.K. Nagar Road, Ghatlodia",
+          "addressLocality": "Ahmedabad",
+          "postalCode": "380061",
+          "addressRegion": "Gujarat",
+          "addressCountry": "IN"
+        },
+        "areaServed": "Gujarat, India",
+        "founder": [
+          { "@type": "Person", "name": "Paresh Desai" },
+          { "@type": "Person", "name": "Varun Desai" }
+        ],
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Luxury Bus Rental" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Mini Bus Travel" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "School Picnic Organizer"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "LTS Tours Organizer" }
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      :root {
+        --obsidian: #0b0f19;
+        --ink: #0e1424;
+        --cyber: #22d3ee;
+        --emerald2: #10b981;
+        --gold: #f5b301;
+      }
+      * {
+        -webkit-tap-highlight-color: transparent;
+      }
+      html,
+      body {
+        background: var(--obsidian);
+        color: #e6eaf2;
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+      body {
+        font-family: "Space Grotesk", sans-serif;
+      }
+      .font-serif-display {
+        font-family: "Instrument Serif", serif;
+        letter-spacing: -0.01em;
+      }
+
+      /* Aurora background */
+      .aurora {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      .aurora::before,
+      .aurora::after {
+        content: "";
+        position: absolute;
+        width: 60vmax;
+        height: 60vmax;
+        border-radius: 50%;
+        filter: blur(120px);
+        opacity: 0.35;
+        animation: drift 22s ease-in-out infinite;
+      }
+      .aurora::before {
+        background: radial-gradient(circle, #22d3ee 0%, transparent 60%);
+        top: -20vmax;
+        left: -10vmax;
+      }
+      .aurora::after {
+        background: radial-gradient(circle, #10b981 0%, transparent 60%);
+        bottom: -25vmax;
+        right: -15vmax;
+        animation-delay: -8s;
+      }
+      .aurora-gold {
+        position: fixed;
+        z-index: 0;
+        width: 40vmax;
+        height: 40vmax;
+        border-radius: 50%;
+        background: radial-gradient(circle, #f5b301 0%, transparent 60%);
+        filter: blur(140px);
+        opacity: 0.15;
+        top: 40%;
+        left: 40%;
+        animation: drift 30s ease-in-out infinite;
+      }
+      @keyframes drift {
+        0%,
+        100% {
+          transform: translate(0, 0) scale(1);
+        }
+        50% {
+          transform: translate(4vmax, -3vmax) scale(1.1);
+        }
+      }
+
+      /* Grain */
+      .grain::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        opacity: 0.06;
+        mix-blend-mode: overlay;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='0.9' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.6'/></svg>");
+      }
+
+      /* Glass */
+      .glass {
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.06),
+          rgba(255, 255, 255, 0.02)
+        );
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(18px) saturate(140%);
+        -webkit-backdrop-filter: blur(18px) saturate(140%);
+      }
+      .glass-strong {
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.09),
+          rgba(255, 255, 255, 0.03)
+        );
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(24px) saturate(160%);
+      }
+
+      /* Tilt cards */
+      .tilt {
+        transform-style: preserve-3d;
+        transition:
+          transform 0.15s ease-out,
+          box-shadow 0.3s ease;
+        will-change: transform;
+      }
+      .tilt-inner {
+        transform: translateZ(40px);
+        transform-style: preserve-3d;
+      }
+
+      /* Neon border on hover */
+      .neon-hover {
+        position: relative;
+      }
+      .neon-hover::before {
+        content: "";
+        position: absolute;
+        inset: -1px;
+        border-radius: inherit;
+        padding: 1px;
+        background: linear-gradient(135deg, #22d3ee, #10b981, #f5b301);
+        -webkit-mask:
+          linear-gradient(#000 0 0) content-box,
+          linear-gradient(#000 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        pointer-events: none;
+      }
+      .neon-hover:hover::before {
+        opacity: 1;
+      }
+      .neon-hover:hover {
+        box-shadow: 0 20px 60px -20px rgba(34, 211, 238, 0.4);
+      }
+
+      /* Gradient text */
+      .grad-text {
+        background: linear-gradient(
+          120deg,
+          #22d3ee 0%,
+          #10b981 50%,
+          #f5b301 100%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      /* Buttons */
+      .btn-primary {
+        position: relative;
+        overflow: hidden;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.9rem 1.6rem;
+        border-radius: 999px;
+        font-weight: 600;
+        background: linear-gradient(120deg, #22d3ee, #10b981);
+        color: #051018;
+        box-shadow: 0 10px 40px -10px rgba(34, 211, 238, 0.6);
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.3s ease;
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 20px 50px -10px rgba(34, 211, 238, 0.8);
+      }
+      .btn-ghost {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.9rem 1.6rem;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        color: #e6eaf2;
+        transition: all 0.2s ease;
+        font-weight: 500;
+      }
+      .btn-ghost:hover {
+        background: rgba(255, 255, 255, 0.06);
+        border-color: rgba(34, 211, 238, 0.5);
+      }
+
+      /* Reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+          opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+          transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .reveal.in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .reveal-delay-1 {
+        transition-delay: 0.1s;
+      }
+      .reveal-delay-2 {
+        transition-delay: 0.2s;
+      }
+      .reveal-delay-3 {
+        transition-delay: 0.3s;
+      }
+
+      /* Split text */
+      .split .word {
+        display: inline-block;
+        overflow: hidden;
+      }
+      .split .word span {
+        display: inline-block;
+        transform: translateY(120%);
+        transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .split.in .word span {
+        transform: translateY(0);
+      }
+
+      /* Bus scene */
+      .scene {
+        position: relative;
+        perspective: 1400px;
+        height: min(560px, 60vh);
+      }
+      .bus-card {
+        position: absolute;
+        border-radius: 24px;
+        overflow: hidden;
+        transform-style: preserve-3d;
+        transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .bus-card svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .trail {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+      }
+      .trail line {
+        stroke-dasharray: 6 10;
+        animation: dashmove 3s linear infinite;
+      }
+      @keyframes dashmove {
+        to {
+          stroke-dashoffset: -80;
+        }
+      }
+
+      /* Marquee */
+      .marquee {
+        display: flex;
+        gap: 3rem;
+        animation: mq 40s linear infinite;
+      }
+      @keyframes mq {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Chat */
+      .chat-bubble {
+        animation: pop 0.4s cubic-bezier(0.2, 0.9, 0.3, 1.4);
+      }
+      @keyframes pop {
+        from {
+          opacity: 0;
+          transform: translateY(8px) scale(0.95);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .typing span {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #22d3ee;
+        display: inline-block;
+        margin: 0 2px;
+        animation: t 1.4s infinite;
+      }
+      .typing span:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+      .typing span:nth-child(3) {
+        animation-delay: 0.4s;
+      }
+      @keyframes t {
+        0%,
+        60%,
+        100% {
+          transform: translateY(0);
+          opacity: 0.4;
+        }
+        30% {
+          transform: translateY(-4px);
+          opacity: 1;
+        }
+      }
+
+      /* Grid pattern */
+      .grid-bg {
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+        background-size: 60px 60px;
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0b0f19;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(#22d3ee, #10b981);
+        border-radius: 10px;
+      }
+
+      /* Mobile nav */
+      .mobile-menu {
+        transform: translateY(-100%);
+        transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .mobile-menu.open {
+        transform: translateY(0);
+      }
+
+      /* Sticky call bar */
+      .sticky-actions {
+        position: fixed;
+        bottom: 1rem;
+        left: 1rem;
+        right: 1rem;
+        z-index: 60;
+        display: none;
+      }
+      @media (max-width: 768px) {
+        .sticky-actions {
+          display: flex;
+          gap: 0.5rem;
+        }
+      }
+
+      /* Hide preview placeholder */
+      [data-lovable-blank-page-placeholder] {
+        display: none !important;
+      }
+    </style>
+  </head>
+
+  <body class="grain">
+    <div class="aurora"></div>
+    <div class="aurora-gold"></div>
+
+    <!-- NAV -->
+    <header class="fixed top-0 inset-x-0 z-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-3">
+        <nav
+          class="glass rounded-full flex items-center justify-between px-4 sm:px-5 py-3"
+        >
+          <a href="#top" class="flex items-center gap-2 min-w-0">
+            <span
+              class="w-9 h-9 rounded-full grid place-items-center bg-gradient-to-br from-cyber to-emerald2 text-obsidian font-bold shrink-0"
+              >JA</span
+            >
+            <span class="font-semibold tracking-tight truncate"
+              >Jay Ambe
+              <span class="text-white/50 hidden sm:inline"
+                >Tours & Travels</span
+              ></span
+            >
+          </a>
+          <div class="hidden md:flex items-center gap-7 text-sm text-white/70">
+            <a href="#fleet" class="hover:text-white transition">Fleet</a>
+            <a href="#services" class="hover:text-white transition">Services</a>
+            <a href="#why" class="hover:text-white transition">Why Us</a>
+            <a href="#ai" class="hover:text-white transition">AI Planner</a>
+            <a href="#contact" class="hover:text-white transition">Contact</a>
+          </div>
+          <a
+            href="tel:+919408391900"
+            class="hidden md:inline-flex btn-primary py-2 px-4 text-sm"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+            Book Now
+          </a>
+          <button
+            id="menuBtn"
+            class="md:hidden w-10 h-10 grid place-items-center rounded-full glass"
+            aria-label="Open menu"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div
+      id="mobileMenu"
+      class="mobile-menu fixed inset-0 z-40 glass-strong pt-24 px-6 md:hidden"
+    >
+      <div class="flex flex-col gap-5 text-2xl font-serif-display">
+        <a href="#fleet" class="mobile-link">Fleet</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#why" class="mobile-link">Why Us</a>
+        <a href="#ai" class="mobile-link">AI Planner</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <div class="pt-6 mt-4 border-t border-white/10 space-y-3 text-base">
+          <a href="tel:+919408391900" class="flex items-center gap-3"
+            ><span class="text-cyber">Paresh</span> +91 94083 91900</a
+          >
+          <a href="tel:+919374068731" class="flex items-center gap-3"
+            ><span class="text-emerald2">Varun</span> +91 93740 68731</a
+          >
+          <a
+            href="mailto:Jayambe070@gmail.com"
+            class="flex items-center gap-3 text-white/80"
+            >Jayambe070@gmail.com</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <main id="top" class="relative z-10">
+      <section class="min-h-screen pt-28 sm:pt-32 pb-16 relative">
+        <div
+          class="absolute inset-0 grid-bg opacity-40 pointer-events-none [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_75%)]"
+        ></div>
+
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6">
+              <div
+                class="reveal inline-flex items-center gap-2 glass rounded-full px-3 py-1.5 text-xs text-white/70 mb-6"
+              >
+                <span
+                  class="w-1.5 h-1.5 rounded-full bg-emerald2 animate-pulse"
+                ></span>
+                Ahmedabad · Est. Route Partner Since 2005
+              </div>
+              <h1
+                class="split font-serif-display text-5xl sm:text-6xl lg:text-7xl leading-[1.02] tracking-tight"
+              >
+                <span class="word"><span>Your&nbsp;</span></span>
+                <span class="word"><span>Journey,&nbsp;</span></span>
+                <span class="word"
+                  ><span class="grad-text italic">Elevated.</span></span
+                >
+                <br />
+                <span class="word"
+                  ><span class="text-white/90">Luxury&nbsp;</span></span
+                >
+                <span class="word"
+                  ><span class="text-white/90">Coaches&nbsp;</span></span
+                >
+                <span class="word"
+                  ><span class="text-white/90">for&nbsp;</span></span
+                >
+                <span class="word"
+                  ><span class="text-white/90">Every&nbsp;</span></span
+                >
+                <span class="word"
+                  ><span class="text-white/90">Mile.</span></span
+                >
+              </h1>
+              <p
+                class="reveal reveal-delay-1 mt-6 text-lg text-white/60 max-w-xl"
+              >
+                Jay Ambe Tours & Travels operates a premium fleet of Luxury AC
+                Buses and Mini Buses for corporate journeys, school picnics and
+                LTS tour circuits across Gujarat.
+              </p>
+              <div class="reveal reveal-delay-2 mt-8 flex flex-wrap gap-3">
+                <a href="#book" class="btn-primary"
+                  >Book Your Adventure
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#fleet" class="btn-ghost">Explore Fleet</a>
+              </div>
+              <div
+                class="reveal reveal-delay-3 mt-10 grid grid-cols-3 max-w-md gap-3"
+              >
+                <div class="glass rounded-2xl p-4">
+                  <div class="text-2xl font-serif-display grad-text">19+</div>
+                  <div class="text-xs text-white/60 mt-1">
+                    Years on the road
+                  </div>
+                </div>
+                <div class="glass rounded-2xl p-4">
+                  <div class="text-2xl font-serif-display grad-text">4.9★</div>
+                  <div class="text-xs text-white/60 mt-1">Repeat clients</div>
+                </div>
+                <div class="glass rounded-2xl p-4">
+                  <div class="text-2xl font-serif-display grad-text">24/7</div>
+                  <div class="text-xs text-white/60 mt-1">Route support</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3D BUS STAGE -->
+            <div class="lg:col-span-6 reveal reveal-delay-2">
+              <div class="scene">
+                <svg
+                  class="trail absolute"
+                  viewBox="0 0 600 500"
+                  preserveAspectRatio="none"
+                >
+                  <defs>
+                    <linearGradient id="tg" x1="0" x2="1">
+                      <stop offset="0" stop-color="#22D3EE" />
+                      <stop offset="1" stop-color="#10B981" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M40 420 Q 200 300 560 380"
+                    stroke="url(#tg)"
+                    stroke-width="1.5"
+                    fill="none"
+                    opacity="0.6"
+                  />
+                  <line
+                    x1="40"
+                    y1="420"
+                    x2="560"
+                    y2="380"
+                    stroke="url(#tg)"
+                    stroke-width="1"
+                  />
+                  <line
+                    x1="0"
+                    y1="200"
+                    x2="600"
+                    y2="180"
+                    stroke="url(#tg)"
+                    stroke-width="0.8"
+                    opacity="0.4"
+                  />
+                </svg>
+
+                <!-- Luxury Coach card -->
+                <div
+                  class="bus-card tilt glass-strong"
+                  data-tilt
+                  style="top: 4%; left: 4%; width: 62%; aspect-ratio: 16/10"
+                >
+                  <div class="tilt-inner p-4 h-full flex flex-col">
+                    <div
+                      class="flex items-center justify-between text-[11px] font-mono text-white/50"
+                    >
+                      <span>◉ LUXURY / 45-SEATER</span
+                      ><span>AC · WI-FI · REST</span>
+                    </div>
+                    <svg viewBox="0 0 400 200" class="my-auto">
+                      <defs>
+                        <linearGradient id="body1" x1="0" x2="0" y1="0" y2="1">
+                          <stop offset="0" stop-color="#F4F6FA" />
+                          <stop offset="1" stop-color="#B8C0CC" />
+                        </linearGradient>
+                        <linearGradient id="win1" x1="0" x2="0" y1="0" y2="1">
+                          <stop offset="0" stop-color="#0A2E3F" />
+                          <stop
+                            offset="1"
+                            stop-color="#22D3EE"
+                            stop-opacity="0.6"
+                          />
+                        </linearGradient>
+                      </defs>
+                      <!-- shadow -->
+                      <ellipse
+                        cx="200"
+                        cy="175"
+                        rx="150"
+                        ry="8"
+                        fill="#22D3EE"
+                        opacity="0.25"
+                        filter="blur(6px)"
+                      />
+                      <!-- body -->
+                      <path
+                        d="M30 140 Q30 70 90 60 L340 60 Q380 60 380 100 L380 140 Q380 155 365 155 L45 155 Q30 155 30 140Z"
+                        fill="url(#body1)"
+                      />
+                      <!-- accent strip -->
+                      <rect
+                        x="30"
+                        y="128"
+                        width="350"
+                        height="6"
+                        fill="#F5B301"
+                      />
+                      <!-- windshield -->
+                      <path
+                        d="M90 70 Q75 72 70 90 L70 120 L120 120 L120 70Z"
+                        fill="url(#win1)"
+                      />
+                      <!-- side windows -->
+                      <g fill="url(#win1)">
+                        <rect x="135" y="78" width="40" height="34" rx="4" />
+                        <rect x="182" y="78" width="40" height="34" rx="4" />
+                        <rect x="229" y="78" width="40" height="34" rx="4" />
+                        <rect x="276" y="78" width="40" height="34" rx="4" />
+                        <rect x="323" y="78" width="40" height="34" rx="4" />
+                      </g>
+                      <!-- door -->
+                      <rect
+                        x="122"
+                        y="118"
+                        width="10"
+                        height="35"
+                        fill="#1a2333"
+                      />
+                      <!-- wheels -->
+                      <circle cx="105" cy="160" r="16" fill="#0B0F19" />
+                      <circle cx="105" cy="160" r="7" fill="#3d4658" />
+                      <circle cx="325" cy="160" r="16" fill="#0B0F19" />
+                      <circle cx="325" cy="160" r="7" fill="#3d4658" />
+                      <!-- headlight -->
+                      <circle cx="65" cy="130" r="4" fill="#F5B301" />
+                    </svg>
+                    <div class="flex items-end justify-between mt-auto">
+                      <div>
+                        <div class="text-xs text-white/50">MODEL</div>
+                        <div class="font-serif-display text-2xl">
+                          Volvo·9600 Class
+                        </div>
+                      </div>
+                      <div class="text-right">
+                        <div class="text-xs text-white/50">FROM</div>
+                        <div class="text-cyber font-mono">₹ on request</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mini Bus card -->
+                <div
+                  class="bus-card tilt glass-strong"
+                  data-tilt
+                  style="bottom: 0%; right: 0%; width: 54%; aspect-ratio: 16/10"
+                >
+                  <div class="tilt-inner p-4 h-full flex flex-col">
+                    <div
+                      class="flex items-center justify-between text-[11px] font-mono text-white/50"
+                    >
+                      <span>◉ MINI / 17-SEATER</span
+                      ><span>AGILE · CITY · TOUR</span>
+                    </div>
+                    <svg viewBox="0 0 400 200" class="my-auto">
+                      <defs>
+                        <linearGradient id="body2" x1="0" x2="0" y1="0" y2="1">
+                          <stop offset="0" stop-color="#FFFFFF" />
+                          <stop offset="1" stop-color="#C9D1DE" />
+                        </linearGradient>
+                        <linearGradient id="win2" x1="0" x2="0" y1="0" y2="1">
+                          <stop offset="0" stop-color="#062033" />
+                          <stop
+                            offset="1"
+                            stop-color="#10B981"
+                            stop-opacity="0.6"
+                          />
+                        </linearGradient>
+                      </defs>
+                      <ellipse
+                        cx="200"
+                        cy="175"
+                        rx="130"
+                        ry="7"
+                        fill="#10B981"
+                        opacity="0.25"
+                        filter="blur(6px)"
+                      />
+                      <!-- tempo traveller silhouette -->
+                      <path
+                        d="M50 145 L50 90 Q55 60 90 55 L300 55 Q345 55 350 90 L355 145 Q355 158 340 158 L65 158 Q50 158 50 145Z"
+                        fill="url(#body2)"
+                      />
+                      <rect
+                        x="50"
+                        y="130"
+                        width="305"
+                        height="5"
+                        fill="#22D3EE"
+                      />
+                      <path
+                        d="M90 65 Q75 70 72 92 L72 115 L115 115 L115 65Z"
+                        fill="url(#win2)"
+                      />
+                      <g fill="url(#win2)">
+                        <rect x="130" y="72" width="45" height="40" rx="4" />
+                        <rect x="182" y="72" width="45" height="40" rx="4" />
+                        <rect x="234" y="72" width="45" height="40" rx="4" />
+                        <rect x="286" y="72" width="45" height="40" rx="4" />
+                      </g>
+                      <circle cx="115" cy="162" r="14" fill="#0B0F19" />
+                      <circle cx="115" cy="162" r="6" fill="#3d4658" />
+                      <circle cx="300" cy="162" r="14" fill="#0B0F19" />
+                      <circle cx="300" cy="162" r="6" fill="#3d4658" />
+                      <circle cx="65" cy="130" r="3" fill="#F5B301" />
+                    </svg>
+                    <div class="flex items-end justify-between mt-auto">
+                      <div>
+                        <div class="text-xs text-white/50">MODEL</div>
+                        <div class="font-serif-display text-xl">
+                          Force Traveller
+                        </div>
+                      </div>
+                      <div class="text-right">
+                        <div class="text-xs text-white/50">IDEAL</div>
+                        <div class="text-emerald2 font-mono">City · Picnic</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOOKING WIDGET -->
+          <div
+            id="book"
+            class="reveal mt-14 glass-strong rounded-3xl p-4 sm:p-6"
+          >
+            <div class="flex flex-col lg:flex-row lg:items-end gap-4">
+              <div class="flex-1 grid sm:grid-cols-4 gap-3">
+                <label class="block">
+                  <span class="text-xs text-white/50 uppercase tracking-wider"
+                    >From</span
+                  >
+                  <input
+                    type="text"
+                    placeholder="Ahmedabad"
+                    class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyber transition"
+                  />
+                </label>
+                <label class="block">
+                  <span class="text-xs text-white/50 uppercase tracking-wider"
+                    >To</span
+                  >
+                  <input
+                    type="text"
+                    placeholder="Statue of Unity"
+                    class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyber transition"
+                  />
+                </label>
+                <label class="block">
+                  <span class="text-xs text-white/50 uppercase tracking-wider"
+                    >Date</span
+                  >
+                  <input
+                    type="date"
+                    class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyber transition text-white/80"
+                  />
+                </label>
+                <label class="block">
+                  <span class="text-xs text-white/50 uppercase tracking-wider"
+                    >Vehicle</span
+                  >
+                  <select
+                    class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyber transition text-white/80"
+                  >
+                    <option class="bg-obsidian">Luxury Bus (45)</option>
+                    <option class="bg-obsidian">Mini Bus (17)</option>
+                    <option class="bg-obsidian">Tempo Traveller (12)</option>
+                  </select>
+                </label>
+              </div>
+              <a href="tel:+919408391900" class="btn-primary justify-center">
+                Reserve Coach
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <section class="py-8 border-y border-white/5 overflow-hidden">
+        <div
+          class="marquee whitespace-nowrap font-serif-display text-3xl sm:text-5xl text-white/20"
+        >
+          <span
+            >Luxury Bus · Mini Bus · School Picnic · LTS Tours · Corporate Fleet
+            · Wedding Convoy · Volvo AC · Force Traveller · Gujarat & Beyond
+            ·&nbsp;</span
+          >
+          <span
+            >Luxury Bus · Mini Bus · School Picnic · LTS Tours · Corporate Fleet
+            · Wedding Convoy · Volvo AC · Force Traveller · Gujarat & Beyond
+            ·&nbsp;</span
+          >
+        </div>
+      </section>
+
+      <!-- FLEET -->
+      <section id="fleet" class="py-24 relative">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div
+            class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14"
+          >
+            <div>
+              <div class="reveal text-cyber font-mono text-xs tracking-widest">
+                / OUR FLEET
+              </div>
+              <h2
+                class="reveal reveal-delay-1 font-serif-display text-4xl sm:text-6xl mt-3"
+              >
+                Coaches engineered for
+                <span class="grad-text italic">every route.</span>
+              </h2>
+            </div>
+            <p class="reveal reveal-delay-2 max-w-md text-white/60">
+              Immaculately maintained vehicles, insured drivers, GPS-tracked
+              routes. Every seat, verified.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div
+              class="tilt neon-hover glass rounded-3xl p-6 sm:p-8 reveal"
+              data-tilt
+            >
+              <div class="tilt-inner">
+                <div
+                  class="flex items-center justify-between text-xs font-mono text-white/50 mb-4"
+                >
+                  <span>01 · LUXURY AC COACH</span><span>45 SEATS</span>
+                </div>
+                <svg viewBox="0 0 400 180" class="w-full">
+                  <ellipse
+                    cx="200"
+                    cy="155"
+                    rx="160"
+                    ry="6"
+                    fill="#22D3EE"
+                    opacity="0.3"
+                    filter="blur(6px)"
+                  />
+                  <path
+                    d="M30 130 Q30 60 90 50 L340 50 Q380 50 380 90 L380 130 Q380 145 365 145 L45 145 Q30 145 30 130Z"
+                    fill="#EEF2F7"
+                  />
+                  <rect x="30" y="118" width="350" height="5" fill="#F5B301" />
+                  <path
+                    d="M90 60 Q75 62 70 80 L70 110 L120 110 L120 60Z"
+                    fill="#0B2233"
+                  />
+                  <g fill="#0B2233">
+                    <rect x="135" y="68" width="40" height="34" rx="4" />
+                    <rect x="182" y="68" width="40" height="34" rx="4" />
+                    <rect x="229" y="68" width="40" height="34" rx="4" />
+                    <rect x="276" y="68" width="40" height="34" rx="4" />
+                    <rect x="323" y="68" width="40" height="34" rx="4" />
+                  </g>
+                  <circle cx="105" cy="150" r="16" fill="#0B0F19" />
+                  <circle cx="105" cy="150" r="7" fill="#3d4658" />
+                  <circle cx="325" cy="150" r="16" fill="#0B0F19" />
+                  <circle cx="325" cy="150" r="7" fill="#3d4658" />
+                </svg>
+                <h3 class="font-serif-display text-3xl mt-4">
+                  Volvo · 9600 Class
+                </h3>
+                <p class="text-white/60 mt-2 text-sm">
+                  Reclining seats, in-coach entertainment, dual-AC, on-board
+                  rest facility for long-haul routes.
+                </p>
+                <div class="mt-5 flex flex-wrap gap-2 text-xs text-white/70">
+                  <span
+                    class="px-3 py-1 rounded-full bg-cyber/10 border border-cyber/30"
+                    >Dual AC</span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-emerald2/10 border border-emerald2/30"
+                    >Wi-Fi</span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-gold/10 border border-gold/30"
+                    >Recliner</span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-white/5 border border-white/10"
+                    >45 Seater</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tilt neon-hover glass rounded-3xl p-6 sm:p-8 reveal reveal-delay-1"
+              data-tilt
+            >
+              <div class="tilt-inner">
+                <div
+                  class="flex items-center justify-between text-xs font-mono text-white/50 mb-4"
+                >
+                  <span>02 · MINI BUS · TRAVELLER</span><span>12–17 SEATS</span>
+                </div>
+                <svg viewBox="0 0 400 180" class="w-full">
+                  <ellipse
+                    cx="200"
+                    cy="155"
+                    rx="140"
+                    ry="6"
+                    fill="#10B981"
+                    opacity="0.3"
+                    filter="blur(6px)"
+                  />
+                  <path
+                    d="M50 135 L50 80 Q55 50 90 45 L300 45 Q345 45 350 80 L355 135 Q355 148 340 148 L65 148 Q50 148 50 135Z"
+                    fill="#F7FAFC"
+                  />
+                  <rect x="50" y="120" width="305" height="5" fill="#22D3EE" />
+                  <path
+                    d="M90 55 Q75 60 72 82 L72 105 L115 105 L115 55Z"
+                    fill="#062033"
+                  />
+                  <g fill="#062033">
+                    <rect x="130" y="62" width="45" height="40" rx="4" />
+                    <rect x="182" y="62" width="45" height="40" rx="4" />
+                    <rect x="234" y="62" width="45" height="40" rx="4" />
+                    <rect x="286" y="62" width="45" height="40" rx="4" />
+                  </g>
+                  <circle cx="115" cy="152" r="14" fill="#0B0F19" />
+                  <circle cx="115" cy="152" r="6" fill="#3d4658" />
+                  <circle cx="300" cy="152" r="14" fill="#0B0F19" />
+                  <circle cx="300" cy="152" r="6" fill="#3d4658" />
+                </svg>
+                <h3 class="font-serif-display text-3xl mt-4">
+                  Force Traveller
+                </h3>
+                <p class="text-white/60 mt-2 text-sm">
+                  Nimble across city routes, hills and school picnics.
+                  Comfortable pushback seats and AC cabin.
+                </p>
+                <div class="mt-5 flex flex-wrap gap-2 text-xs text-white/70">
+                  <span
+                    class="px-3 py-1 rounded-full bg-cyber/10 border border-cyber/30"
+                    >Compact</span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-emerald2/10 border border-emerald2/30"
+                    >Fuel-Smart</span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-gold/10 border border-gold/30"
+                    >Family Safe</span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-white/5 border border-white/10"
+                    >17 Seater</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES BENTO -->
+      <section id="services" class="py-24 relative">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-14 max-w-3xl">
+            <div class="reveal text-cyber font-mono text-xs tracking-widest">
+              / SERVICES
+            </div>
+            <h2
+              class="reveal reveal-delay-1 font-serif-display text-4xl sm:text-6xl mt-3"
+            >
+              Four ways we move
+              <span class="grad-text italic">people you love.</span>
+            </h2>
+          </div>
+
+          <div class="grid md:grid-cols-6 gap-4 md:gap-5 auto-rows-[220px]">
+            <article
+              class="tilt neon-hover glass rounded-3xl p-6 md:col-span-4 md:row-span-2 relative overflow-hidden reveal"
+              data-tilt
+            >
+              <div
+                class="tilt-inner h-full flex flex-col justify-between relative z-10"
+              >
+                <div>
+                  <span class="text-xs font-mono text-cyber">01</span>
+                  <h3 class="font-serif-display text-4xl sm:text-5xl mt-2">
+                    Luxury Bus Rental
+                  </h3>
+                  <p class="text-white/60 mt-3 max-w-md">
+                    Volvo-class AC coaches for weddings, corporate outings and
+                    inter-city convoys. Chauffeur-driven, immaculately serviced.
+                  </p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-cyber">
+                  Enquire → <span class="h-px w-24 bg-cyber/40"></span>
+                </div>
+              </div>
+              <div class="absolute -right-16 -bottom-10 opacity-30 w-[560px]">
+                <svg viewBox="0 0 400 180">
+                  <path
+                    d="M30 130 Q30 60 90 50 L340 50 Q380 50 380 90 L380 130 Q380 145 365 145 L45 145 Q30 145 30 130Z"
+                    fill="#22D3EE"
+                    opacity="0.5"
+                  />
+                </svg>
+              </div>
+            </article>
+
+            <article
+              class="tilt neon-hover glass rounded-3xl p-6 md:col-span-2 reveal reveal-delay-1"
+              data-tilt
+            >
+              <div class="tilt-inner">
+                <span class="text-xs font-mono text-emerald2">02</span>
+                <h3 class="font-serif-display text-2xl mt-2">
+                  Premium Mini Bus
+                </h3>
+                <p class="text-white/60 mt-2 text-sm">
+                  Force Traveller · 12 to 17 seats · AC · flexible city + hills.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="tilt neon-hover glass rounded-3xl p-6 md:col-span-2 reveal reveal-delay-2"
+              data-tilt
+            >
+              <div class="tilt-inner">
+                <span class="text-xs font-mono text-gold">03</span>
+                <h3 class="font-serif-display text-2xl mt-2">
+                  School Picnic Organizer
+                </h3>
+                <p class="text-white/60 mt-2 text-sm">
+                  Trained drivers, safety-briefed staff, curated day-plans for
+                  schools & institutions.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="tilt neon-hover glass rounded-3xl p-6 md:col-span-3 relative overflow-hidden reveal reveal-delay-1"
+              data-tilt
+            >
+              <div class="tilt-inner relative z-10">
+                <span class="text-xs font-mono text-white/60">04</span>
+                <h3 class="font-serif-display text-3xl mt-2">
+                  LTS Tours Organizer
+                </h3>
+                <p class="text-white/60 mt-2 text-sm max-w-md">
+                  End-to-end long-tour planning with stays, sightseeing and
+                  cultural stops across Gujarat, Rajasthan and beyond.
+                </p>
+              </div>
+              <div class="absolute right-4 top-4 opacity-40">
+                <svg
+                  width="120"
+                  height="120"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="url(#lg)"
+                  stroke-width="0.5"
+                >
+                  <defs>
+                    <linearGradient id="lg" x1="0" x2="1">
+                      <stop offset="0" stop-color="#22D3EE" />
+                      <stop offset="1" stop-color="#F5B301" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                  />
+                </svg>
+              </div>
+            </article>
+
+            <article
+              class="tilt neon-hover glass rounded-3xl p-6 md:col-span-3 relative overflow-hidden reveal reveal-delay-2"
+              data-tilt
+            >
+              <div class="tilt-inner">
+                <span class="text-xs font-mono text-cyber">✦</span>
+                <h3 class="font-serif-display text-3xl mt-2">
+                  Custom Corporate Fleet
+                </h3>
+                <p class="text-white/60 mt-2 text-sm">
+                  Recurring employee shuttles, offsite retreats and event
+                  logistics on retainer.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY -->
+      <section id="why" class="py-24 relative">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-5">
+              <div class="reveal text-cyber font-mono text-xs tracking-widest">
+                / WHY JAY AMBE
+              </div>
+              <h2
+                class="reveal reveal-delay-1 font-serif-display text-4xl sm:text-6xl mt-3"
+              >
+                A ride that <span class="grad-text italic">feels curated.</span>
+              </h2>
+              <p class="reveal reveal-delay-2 mt-6 text-white/60">
+                Not a rental — a partnership. Repeat schools, corporates and
+                families rely on us because every detail is planned before you
+                board.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 space-y-4">
+              <div
+                class="reveal glass rounded-2xl p-6 flex items-start gap-5 hover:bg-white/[0.05] transition group"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl grid place-items-center bg-cyber/10 border border-cyber/30 shrink-0 group-hover:scale-110 transition"
+                >
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#22D3EE"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2C20 17.5 12 22 12 22z"
+                    />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <h4 class="font-serif-display text-2xl">
+                    Reliability, by clock.
+                  </h4>
+                  <p class="text-white/60 text-sm mt-1">
+                    GPS-tracked, punctual pick-ups. Every trip logged, every
+                    driver vetted.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="reveal reveal-delay-1 glass rounded-2xl p-6 flex items-start gap-5 hover:bg-white/[0.05] transition group"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl grid place-items-center bg-emerald2/10 border border-emerald2/30 shrink-0 group-hover:scale-110 transition"
+                >
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#10B981"
+                    stroke-width="2"
+                  >
+                    <path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4" />
+                    <path d="M4 6v12c0 1.1.9 2 2 2h14v-4" />
+                    <path d="M18 12a2 2 0 0 0 0 4h4v-4h-4z" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <h4 class="font-serif-display text-2xl">Luxury Comfort.</h4>
+                  <p class="text-white/60 text-sm mt-1">
+                    Deep-recline seats, dual-AC, entertainment and rest
+                    amenities on long-hauls.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="reveal reveal-delay-2 glass rounded-2xl p-6 flex items-start gap-5 hover:bg-white/[0.05] transition group"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl grid place-items-center bg-gold/10 border border-gold/30 shrink-0 group-hover:scale-110 transition"
+                >
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#F5B301"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 2v20M2 12h20" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <h4 class="font-serif-display text-2xl">
+                    Personalized Routing.
+                  </h4>
+                  <p class="text-white/60 text-sm mt-1">
+                    Route plans built around your stops, timings and passengers
+                    — not a fixed template.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI PLANNER -->
+      <section id="ai" class="py-24 relative">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5">
+              <div class="reveal text-cyber font-mono text-xs tracking-widest">
+                / COGNITIVE PLANNER
+              </div>
+              <h2
+                class="reveal reveal-delay-1 font-serif-display text-4xl sm:text-6xl mt-3"
+              >
+                Draft your itinerary
+                <span class="grad-text italic">in seconds.</span>
+              </h2>
+              <p class="reveal reveal-delay-2 mt-6 text-white/60 max-w-md">
+                Chat with our on-page planner — describe the trip, we suggest
+                the coach, stops and rough plan. Confirm on WhatsApp.
+              </p>
+              <div class="reveal reveal-delay-3 mt-6 flex gap-3 flex-wrap">
+                <button class="btn-ghost text-sm suggest">
+                  School picnic to Adalaj
+                </button>
+                <button class="btn-ghost text-sm suggest">
+                  Wedding convoy · 3 days
+                </button>
+                <button class="btn-ghost text-sm suggest">
+                  Statue of Unity day trip
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 reveal reveal-delay-2">
+              <div class="glass-strong rounded-3xl p-4 sm:p-6">
+                <div
+                  class="flex items-center gap-3 pb-4 border-b border-white/10"
+                >
+                  <div
+                    class="w-9 h-9 rounded-full bg-gradient-to-br from-cyber to-emerald2 grid place-items-center text-obsidian font-bold"
+                  >
+                    JA
+                  </div>
+                  <div class="min-w-0">
+                    <div class="text-sm font-medium">Jay Ambe AI Planner</div>
+                    <div class="text-xs text-emerald2 flex items-center gap-1">
+                      <span
+                        class="w-1.5 h-1.5 rounded-full bg-emerald2 animate-pulse"
+                      ></span>
+                      Online · replies in seconds
+                    </div>
+                  </div>
+                </div>
+                <div
+                  id="chatWindow"
+                  class="mt-4 space-y-3 h-72 overflow-y-auto pr-2"
+                >
+                  <div class="chat-bubble flex gap-3">
+                    <div
+                      class="w-8 h-8 rounded-full bg-cyber/20 border border-cyber/40 shrink-0"
+                    ></div>
+                    <div
+                      class="glass rounded-2xl rounded-tl-sm px-4 py-3 text-sm max-w-md"
+                    >
+                      Hi! Tell me where you want to go and how many people. I'll
+                      suggest the ideal coach and plan.
+                    </div>
+                  </div>
+                </div>
+                <form id="chatForm" class="mt-4 flex gap-2">
+                  <input
+                    id="chatInput"
+                    type="text"
+                    placeholder="e.g. 40 kids to Adalaj Stepwell on Friday…"
+                    class="flex-1 bg-white/5 border border-white/10 rounded-full px-5 py-3 text-sm focus:outline-none focus:border-cyber transition"
+                  />
+                  <button class="btn-primary py-3 px-5 text-sm">Send</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT / FOOTER -->
+      <section id="contact" class="py-24 relative">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5">
+              <div class="reveal text-cyber font-mono text-xs tracking-widest">
+                / CONTACT
+              </div>
+              <h2
+                class="reveal reveal-delay-1 font-serif-display text-4xl sm:text-6xl mt-3"
+              >
+                Let's plan your
+                <span class="grad-text italic">next journey.</span>
+              </h2>
+
+              <div class="mt-8 space-y-3">
+                <a
+                  href="tel:+919408391900"
+                  class="reveal glass rounded-2xl p-5 flex items-center justify-between group hover:bg-white/[0.06] transition"
+                >
+                  <div class="min-w-0">
+                    <div class="text-xs text-cyber font-mono">
+                      PARESH DESAI (PATEL)
+                    </div>
+                    <div class="font-serif-display text-2xl mt-1 truncate">
+                      +91 94083 91900
+                    </div>
+                    <div class="text-xs text-white/50">
+                      Alt · +91 76982 35959
+                    </div>
+                  </div>
+                  <div
+                    class="w-10 h-10 rounded-full grid place-items-center bg-cyber/10 border border-cyber/30 shrink-0 group-hover:scale-110 transition"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#22D3EE"
+                      stroke-width="2.2"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                  </div>
+                </a>
+
+                <a
+                  href="tel:+919374068731"
+                  class="reveal reveal-delay-1 glass rounded-2xl p-5 flex items-center justify-between group hover:bg-white/[0.06] transition"
+                >
+                  <div class="min-w-0">
+                    <div class="text-xs text-emerald2 font-mono">
+                      VARUN DESAI (PATEL)
+                    </div>
+                    <div class="font-serif-display text-2xl mt-1 truncate">
+                      +91 93740 68731
+                    </div>
+                    <div class="text-xs text-white/50">
+                      Landline · +91 94264 19293
+                    </div>
+                  </div>
+                  <div
+                    class="w-10 h-10 rounded-full grid place-items-center bg-emerald2/10 border border-emerald2/30 shrink-0 group-hover:scale-110 transition"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#10B981"
+                      stroke-width="2.2"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                  </div>
+                </a>
+
+                <a
+                  href="mailto:Jayambe070@gmail.com"
+                  class="reveal reveal-delay-2 glass rounded-2xl p-5 flex items-center justify-between group hover:bg-white/[0.06] transition"
+                >
+                  <div class="min-w-0">
+                    <div class="text-xs text-gold font-mono">EMAIL</div>
+                    <div class="font-serif-display text-2xl mt-1 truncate">
+                      Jayambe070@gmail.com
+                    </div>
+                    <div class="text-xs text-white/50">
+                      Quotes · itineraries · invoices
+                    </div>
+                  </div>
+                  <div
+                    class="w-10 h-10 rounded-full grid place-items-center bg-gold/10 border border-gold/30 shrink-0 group-hover:scale-110 transition"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#F5B301"
+                      stroke-width="2.2"
+                    >
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="M22 6l-10 7L2 6" />
+                    </svg>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 reveal reveal-delay-1">
+              <div class="glass-strong rounded-3xl overflow-hidden">
+                <div class="p-6">
+                  <div class="text-xs font-mono text-white/50">
+                    HEADQUARTERS
+                  </div>
+                  <address
+                    class="not-italic font-serif-display text-2xl mt-2 leading-snug"
+                  >
+                    17, Kirti Tenament,<br />
+                    b/h. Shankarda Hall, K.K. Nagar Road,<br />
+                    Ghatlodia, Ahmedabad — 380061
+                  </address>
+                </div>
+                <div class="relative h-80 border-t border-white/10">
+                  <iframe
+                    src="https://www.google.com/maps?q=Ghatlodia,Ahmedabad,K.K.Nagar+Road&output=embed"
+                    class="absolute inset-0 w-full h-full grayscale-[0.4] contrast-[1.1] brightness-[0.75] invert-[0.9] hue-rotate-180"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Jay Ambe Tours & Travels — Ghatlodia, Ahmedabad"
+                  >
+                  </iframe>
+                  <div
+                    class="absolute inset-0 pointer-events-none bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-20 pt-8 border-t border-white/10 grid md:grid-cols-2 gap-4 text-sm text-white/50"
+          >
+            <div>
+              © <span id="yr"></span> Jay Ambe Tours & Travels. All rights
+              reserved.
+            </div>
+            <div class="md:text-right">
+              Ahmedabad · Gujarat · India · Serving all of Western India
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky mobile actions -->
+    <div class="sticky-actions">
+      <a
+        href="tel:+919408391900"
+        class="flex-1 btn-primary justify-center py-3 text-sm"
+        >Call Paresh</a
+      >
+      <a
+        href="https://wa.me/919374068731"
+        class="flex-1 btn-ghost justify-center py-3 text-sm bg-white/5"
+        >WhatsApp Varun</a
+      >
+    </div>
+
+    <script>
+      // Year
+      document.getElementById("yr").textContent = new Date().getFullYear();
+
+      // Mobile menu
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      menuBtn.addEventListener("click", () =>
+        mobileMenu.classList.toggle("open"),
+      );
+      mobileMenu
+        .querySelectorAll('.mobile-link, a[href^="#"]')
+        .forEach((a) =>
+          a.addEventListener("click", () =>
+            mobileMenu.classList.remove("open"),
+          ),
+        );
+
+      // Reveal on scroll
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      document
+        .querySelectorAll(".reveal, .split")
+        .forEach((el) => io.observe(el));
+
+      // Split text — wrap letters
+      document.querySelectorAll(".split").forEach((el) => {
+        el.querySelectorAll(".word").forEach((w, i) => {
+          const span = w.querySelector("span");
+          if (span) span.style.transitionDelay = 0.05 * i + "s";
+        });
+      });
+
+      // 3D tilt
+      const tiltEls = document.querySelectorAll("[data-tilt]");
+      tiltEls.forEach((el) => {
+        let rect;
+        const enter = () => (rect = el.getBoundingClientRect());
+        const move = (e) => {
+          if (!rect) rect = el.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          el.style.transform = `perspective(1200px) rotateX(${(-y * 10).toFixed(2)}deg) rotateY(${(x * 12).toFixed(2)}deg) translateZ(0)`;
+        };
+        const leave = () => {
+          el.style.transform = "perspective(1200px) rotateX(0) rotateY(0)";
+          rect = null;
+        };
+        el.addEventListener("mouseenter", enter);
+        el.addEventListener("mousemove", move);
+        el.addEventListener("mouseleave", leave);
+      });
+
+      // GSAP parallax
+      if (window.gsap && window.ScrollTrigger) {
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.utils.toArray(".bus-card").forEach((card, i) => {
+          gsap.to(card, {
+            yPercent: i === 0 ? -12 : 12,
+            ease: "none",
+            scrollTrigger: {
+              trigger: card,
+              start: "top bottom",
+              end: "bottom top",
+              scrub: true,
+            },
+          });
+        });
+        gsap.to(".aurora-gold", {
+          xPercent: 20,
+          yPercent: -10,
+          scrollTrigger: {
+            trigger: "body",
+            start: "top top",
+            end: "bottom top",
+            scrub: true,
+          },
+        });
+      }
+
+      // AI planner
+      const chatWindow = document.getElementById("chatWindow");
+      const chatForm = document.getElementById("chatForm");
+      const chatInput = document.getElementById("chatInput");
+
+      function addBubble(text, from = "bot") {
+        const wrap = document.createElement("div");
+        wrap.className =
+          "chat-bubble flex gap-3 " + (from === "user" ? "justify-end" : "");
+        wrap.innerHTML =
+          from === "bot"
+            ? `<div class="w-8 h-8 rounded-full bg-cyber/20 border border-cyber/40 shrink-0"></div>
+         <div class="glass rounded-2xl rounded-tl-sm px-4 py-3 text-sm max-w-md">${text}</div>`
+            : `<div class="rounded-2xl rounded-tr-sm px-4 py-3 text-sm max-w-md" style="background:linear-gradient(120deg,#22D3EE,#10B981);color:#051018;">${text}</div>`;
+        chatWindow.appendChild(wrap);
+        chatWindow.scrollTop = chatWindow.scrollHeight;
+      }
+
+      function addTyping() {
+        const wrap = document.createElement("div");
+        wrap.id = "typing";
+        wrap.className = "chat-bubble flex gap-3";
+        wrap.innerHTML = `<div class="w-8 h-8 rounded-full bg-cyber/20 border border-cyber/40 shrink-0"></div>
+      <div class="glass rounded-2xl px-4 py-3 typing"><span></span><span></span><span></span></div>`;
+        chatWindow.appendChild(wrap);
+        chatWindow.scrollTop = chatWindow.scrollHeight;
+      }
+      function removeTyping() {
+        const t = document.getElementById("typing");
+        if (t) t.remove();
+      }
+
+      function plan(input) {
+        const q = input.toLowerCase();
+        let coach = "Luxury AC Coach (45)";
+        if (/\b(mini|small|12|17|kids? group)\b/.test(q))
+          coach = "Force Traveller (17)";
+        if (/\b(wedding|convoy|3 days|multi.?day)\b/.test(q))
+          coach = "Volvo 9600 · multi-day package";
+
+        const dest =
+          (q.match(/to ([a-z ]{3,30})/) || [])[1] || "your destination";
+        return `Perfect — for ${dest.trim()}, I'd recommend a <b>${coach}</b>.<br/>
+      Suggested plan: pickup 07:00 · scenic route · lunch halt · guided stop · return by 20:00.<br/>
+      Want me to send this to Paresh for a firm quote? Tap <a href="tel:+919408391900" class="text-cyber underline">+91 94083 91900</a>.`;
+      }
+
+      chatForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const val = chatInput.value.trim();
+        if (!val) return;
+        addBubble(val, "user");
+        chatInput.value = "";
+        addTyping();
+        setTimeout(() => {
+          removeTyping();
+          addBubble(plan(val), "bot");
+        }, 900);
+      });
+
+      document.querySelectorAll(".suggest").forEach((b) =>
+        b.addEventListener("click", () => {
+          chatInput.value = b.textContent.trim();
+          chatForm.dispatchEvent(new Event("submit"));
+        }),
+      );
+    </script>
+  </body>
+</html>
